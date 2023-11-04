@@ -1,13 +1,17 @@
 Where is it really coming from?
 
 * os.fork() 
-    * no hits
+    * no hits in SD
 * os.forkpty() 
+    * no hits in SD
 * socketserver.ForkingMixIn 
+    * no hits in SD
 * http.server.CGIHTTPRequestHandler 
+    * no hits in SD
 * multiprocessing and concurrent.futures.ProcessPool 
+    * no hits in SD
 * pty.fork()
-
+    * no hits in SD
 
 `../../../../../opt/hostedtoolcache/Python/3.12.0/x64/lib/python3.12/site-packages/sh.py:1980`
   `/opt/hostedtoolcache/Python/3.12.0/x64/lib/python3.12/site-packages/sh.py:1980: DeprecationWarning: This process (pid=2077) is multi-threaded, use of fork() may lead to deadlocks in the child.`
