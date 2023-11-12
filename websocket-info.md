@@ -33,3 +33,5 @@ self._target(*self._args, **self._kwargs)
 File "/home/smokey/SmokeDetector/editwatcher.py", line 56, in _start
 msg = self.socket.recv()
 ~~~
+
+According to https://websockets.readthedocs.io/en/stable/reference/exceptions.html, ConnectionResetError is not thrown by websocket
