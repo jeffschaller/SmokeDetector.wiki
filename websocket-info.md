@@ -4,3 +4,14 @@ Make editwatcher and deletionwatcher more like websocket
 websocket's logic is in https://github.com/Charcoal-SE/SmokeDetector/blob/075901435e175a25939d82886b5285694f633f3d/metasmoke.py#L170
 
 update the code inside: https://github.com/Charcoal-SE/SmokeDetector/blob/075901435e175a25939d82886b5285694f633f3d/editwatcher.py#L54
+
+Error:
+~~~
+### ConnectionResetError on teward/Osiris at 2022-05-31T16:34:03Z: [Errno 104] Connection reset by peer
+File "/home/smokey/SmokeDetector/excepthook.py", line 44, in run_with_except_hook
+run_old(*args, **kw)
+File "/usr/lib/python3.8/threading.py", line 870, in run
+self._target(*self._args, **self._kwargs)
+File "/home/smokey/SmokeDetector/editwatcher.py", line 56, in _start
+msg = self.socket.recv()
+~~~
