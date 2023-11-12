@@ -2,6 +2,22 @@ Issue https://github.com/Charcoal-SE/SmokeDetector/issues/7043;
 Make editwatcher and deletionwatcher more like websocket
 
 websocket's logic is in https://github.com/Charcoal-SE/SmokeDetector/blob/075901435e175a25939d82886b5285694f633f3d/metasmoke.py#L170
+~~~
+                while True:
+                    a = GlobalVars.metasmoke_ws.recv()
+                    try:
+                        data = json.loads(a)
+                        Metasmoke.handle_websocket_data(data)
+                        GlobalVars.MSStatus.succeeded()
+                        failed_connection_attempts = 0
+                    except ConnectionError:
+                        raise
+                    except Exception as e:
+                        log('error', '{}: {}'.format(type(e).__name__, e))
+                        log_current_exception()
+                        GlobalVars.MSStatus.failed()
+                        Metasmoke.connect_websocket()
+~~~
 
 update the code inside: https://github.com/Charcoal-SE/SmokeDetector/blob/075901435e175a25939d82886b5285694f633f3d/editwatcher.py#L54
 
