@@ -10,9 +10,11 @@ look for / watch all the places that call approve(); seems to just be in [gitman
 
 
 Test manually, somehow, with pytest and:
+```
     with monkeypatch.context() as m:
         # Oh no GitHub is down
         original_get = requests.get
         m.setattr("requests.get", lambda *args, **kwargs: None)
         assert chatcommands.approve(8888, original_msg=msg) == "Cannot connect to GitHub API"
         m.setattr("requests.get", original_get)
+```
