@@ -7,3 +7,12 @@ look for / watch all the places that call approve(); seems to just be in [gitman
 * assert chatcommands.approve(8888, original_msg=msg).startswith("You need blacklist manager privileges")
 * assert chatcommands.approve(8888, original_msg=msg) == "Cannot connect to GitHub API"
 * assert chatcommands.approve(2518, original_msg=msg)[:8] in {"PR #2518", "Cannot c"}
+
+
+Test manually, somehow, with pytest and:
+    with monkeypatch.context() as m:
+        # Oh no GitHub is down
+        original_get = requests.get
+        m.setattr("requests.get", lambda *args, **kwargs: None)
+        assert chatcommands.approve(8888, original_msg=msg) == "Cannot connect to GitHub API"
+        m.setattr("requests.get", original_get)
