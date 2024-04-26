@@ -19,3 +19,9 @@ Test manually, somehow, with pytest and:
         assert chatcommands.approve(8888, original_msg=msg) == "Cannot connect to GitHub API"
         m.setattr("requests.get", original_get)
 ```
+
+
+* `!!/reject 12345 5 false positives, no known hits.`; account for \d+ (19+ characters)
+* maybe make exceptions for < 19 chars if: 'superseded by \d+' or match('author') && match('request')
+* for watches, allow leading whitespace (if that's the only problem)
+* addblue -- allow a trailing comment (throw away?)
