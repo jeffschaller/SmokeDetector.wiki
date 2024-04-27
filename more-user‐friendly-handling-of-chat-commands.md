@@ -7,4 +7,4 @@ Items:
 * `reject`: `!!/reject 12345 5 false positives, no known hits.`: account for \d+ (19+ characters)
 * `reject`: maybe make exceptions for < 19 chars if: matched by: 'superseded by \d+' or (match('author') && match('request'))
 * `watch`: allow leading whitespace
-* `addblu`: allow a trailing comment (and just throw away the comment)
+* `addblu`: allow a trailing comment (and just throw away the comment); might be better placed in `get_user_from_list_command`
