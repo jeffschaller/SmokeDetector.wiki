@@ -5,6 +5,6 @@
 Items:
 * `report`: make the split more forgiving (https://github.com/Charcoal-SE/SmokeDetector/pull/10755): change ` urls = argsraw[0].split(' ')` to `urls = argsraw[0].split(sep=None)`
 * `reject`: `!!/reject 12345 5 false positives, no known hits.`: account for \d+ (19+ characters)
-* `reject`: maybe make exceptions for < 19 chars if: 'superseded by \d+' or match('author') && match('request')
+* `reject`: maybe make exceptions for < 19 chars if: matched by: 'superseded by \d+' or (match('author') && match('request'))
 * `watch`: allow leading whitespace
-* `addblu`: allow a trailing comment (and throw away the comment?)
+* `addblu`: allow a trailing comment (and just throw away the comment)
