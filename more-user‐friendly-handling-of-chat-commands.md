@@ -13,7 +13,7 @@ Items:
 
 * `reject`: allow for commonly-used reasons that are too short. Blacklisters often close a PR with short reasons, such as "superseded by 12345" or "at author's request", or "requested by author" (both 19 characters!). This change would allow a short reason (less than 20 characters) if: matched by: 'superseded by \d+' or (match('author') && match('request')).
 
-* `watch`: allow leading whitespace in the pattern
+* `watch`: allow leading whitespace in the pattern; there's specific code to watch for this: `if regex.search(r"^\s+", pattern): other_issues.append("The pattern starts with whitespace.")`
 
 * `addblu` / `rmwlu` / `iswlu`: allow a trailing comment (and just throw away the comment); might be better placed in `get_user_from_list_command`, which would modify multiple commands' behavior
 
