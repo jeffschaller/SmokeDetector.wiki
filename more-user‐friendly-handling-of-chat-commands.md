@@ -3,7 +3,7 @@
 3. create PR with the consensus and link it to the Issue/FR
 
 Items:
-* `report`: make the split more forgiving (https://github.com/Charcoal-SE/SmokeDetector/pull/10755). In situations where multiple spaces exist after the URL(s) and before the custom reason, the first element of "argsraw" might have trailing space(s), avoiding the message "That does not look like a valid post URL". This change uses string.split()'s behavior with sep=None to regard runs of consecutive whitespace as a single separator (https://docs.python.org/3.3/library/stdtypes.html#str.split). This change also allows for multiple spaces between multiple URLs. Code change = `urls = argsraw[0].split(' ')` to `urls = argsraw[0].split(sep=None)`
+* `report`: make the whitespace splitting more forgiving (previously https://github.com/Charcoal-SE/SmokeDetector/pull/10755). In situations where multiple spaces exist after the URL(s) and before the custom reason, the first element of "argsraw" might have trailing space(s), resulting in the message "That does not look like a valid post URL". This change uses string.split()'s behavior with sep=None to regard runs of consecutive whitespace as a single separator (https://docs.python.org/3.3/library/stdtypes.html#str.split). This change also allows for multiple spaces between URLs. Code change = `urls = argsraw[0].split(' ')` to `urls = argsraw[0].split(sep=None)`
 
 * `reject`: allow for missing double-quotes around the reason; would accept: `!!/reject 12345 5 false positives, no known hits.`; match: "\d+ then 19+ characters" without double-quotes 
 
