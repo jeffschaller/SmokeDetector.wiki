@@ -15,7 +15,7 @@ Items:
 
 * `watch`: allow leading whitespace in the pattern
 
-* `addblu`: allow a trailing comment (and just throw away the comment); might be better placed in `get_user_from_list_command`, which would modify multiple commands' behavior
+* `addblu` / `rmwlu` / `iswlu`: allow a trailing comment (and just throw away the comment); might be better placed in `get_user_from_list_command`, which would modify multiple commands' behavior
 
 
 Context:
