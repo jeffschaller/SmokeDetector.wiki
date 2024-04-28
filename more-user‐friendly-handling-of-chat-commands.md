@@ -21,10 +21,10 @@ Items:
 Context:
 command | error response | count error | total command (total search hits) | error %
 -- | -- | -- | -- | --
-report | That does not look like a valid post URL | **276** | 32085 | 0.8602150538%
-reject | Please provide an adequate reason for rejection (at least 20 characters long) so the user | **78** | 1286 | **6.065318818%**
-blacklist-keyword | "The pattern starts with whitespace." | **68** | 30926 | 0.2198797129%
-addblu | "Invalid format. Valid format: `!!/addblu profileurl` *or* `!!/addblu userid sitename`." | 40 | 1677 | 2.385211688%
-isblu | "Invalid format. Valid format: `!!/isblu profileurl` *or* `!!/isblu userid sitename`." | 33 | 629 | **5.246422893%**
-rmwlu | "Invalid format. Valid format: `!!/rmwlu profileurl` *or* `!!/rmwlu userid sitename`." | 5 | 64 | **7.8125%**
+report | That does not look like a valid post URL | **276** | 32085 | 0.86%
+reject | Please provide an adequate reason for rejection (at least 20 characters long) so the user | **78** | 1286 | **6.06%**
+blacklist-keyword | "The pattern starts with whitespace." | **68** | 30926 | 0.22%
+addblu | "Invalid format. Valid format: `!!/addblu profileurl` *or* `!!/addblu userid sitename`." | 40 | 1677 | 2.38%
+isblu | "Invalid format. Valid format: `!!/isblu profileurl` *or* `!!/isblu userid sitename`." | 33 | 629 | **5.24%**
+rmwlu | "Invalid format. Valid format: `!!/rmwlu profileurl` *or* `!!/rmwlu userid sitename`." | 5 | 64 | **7.81%**
 
