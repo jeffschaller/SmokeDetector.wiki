@@ -3,7 +3,7 @@
     * Solution = accommodate common user inputs in various chat commands. 
     * Alternatives = (a) pick and choose which to implement; (b) leave the chat command parsing as-is. 
     * Context = rough search numbers of raw hits and percent-error for the various chat commands.
-2. Guide the discussion towards which modifications you'd like to see included or excluded.
+2. Suggest that the discussion focus on which changes you'd like to see included or excluded.
 3. create PR with the consensus and link it to the Issue/FR
 
 Items:
