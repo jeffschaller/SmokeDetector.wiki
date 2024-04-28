@@ -1,4 +1,8 @@
-1. Come up with a proposal (all-inclusive?) and post it as an Issue (Feature request) on the CHQ repo: https://github.com/Charcoal-SE/SmokeDetector/issues and self-assign it. Problem = users not remembering (or being careful enough with) the strict syntax of some chat commands. Solution = relax the parsing of those chat commands. Alternatives = certainly no harm in leaving it as-is. Context = rough search numbers of raw hits and percent-error for the various chat commands.
+1. Come up with a proposal (all-inclusive?) and post it as an Issue (Feature request) on the CHQ repo: https://github.com/Charcoal-SE/SmokeDetector/issues and self-assign it. 
+    * Problem = users not remembering (or being careful enough with) the strict syntax of some chat commands. 
+    * Solution = relax the parsing of those chat commands. 
+    * Alternatives = certainly no harm in leaving it as-is. 
+    * Context = rough search numbers of raw hits and percent-error for the various chat commands.
 2. Guide the discussion towards which modifications you'd like to see included or excluded.
 3. create PR with the consensus and link it to the Issue/FR
 
