@@ -21,9 +21,9 @@ Items:
 Context:
 command | error response | count error | total command (total search hits) | error %
 -- | -- | -- | -- | --
-report | That does not look like a valid post URL | **276 **| 32085 | 0.008602150538
-reject | Please provide an adequate reason for rejection (at least 20 characters long) so the user | **78 **| 1286 | **0.06065318818**
-blacklist-keyword | "The pattern starts with whitespace." | **68 **| 30926 | 0.002198797129
+report | That does not look like a valid post URL | **276** | 32085 | 0.008602150538
+reject | Please provide an adequate reason for rejection (at least 20 characters long) so the user | **78** | 1286 | **0.06065318818**
+blacklist-keyword | "The pattern starts with whitespace." | **68** | 30926 | 0.002198797129
 addblu | "Invalid format. Valid format: `!!/addblu profileurl` *or* `!!/addblu userid sitename`." | 40 | 1677 | 0.02385211688
 isblu | "Invalid format. Valid format: `!!/isblu profileurl` *or* `!!/isblu userid sitename`." | 33 | 629 | **0.05246422893**
 rmwlu | "Invalid format. Valid format: `!!/rmwlu profileurl` *or* `!!/rmwlu userid sitename`." | 5 | 64 | **0.078125**
