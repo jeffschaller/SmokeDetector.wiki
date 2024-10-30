@@ -12,3 +12,4 @@ Complications:
 
 Info:
 * ms chat user: https://chat.stackexchange.com/users/478536/metasmoke
+* file is likely https://github.com/Charcoal-SE/metasmoke/blob/master/app/models/feedback.rb
