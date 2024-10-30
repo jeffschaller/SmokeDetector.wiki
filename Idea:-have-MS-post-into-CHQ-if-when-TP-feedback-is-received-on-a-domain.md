@@ -1,0 +1,11 @@
+1. new spam domain is seen in a post (`spam.example.com`)
+2. TP feedback is given, making `spam.example.com` be 1/0/0
+3. IIF (one of the domains) in the now-TP post is 1/0/0 (could consider 1+/0/0, but those have higher odds of being watched already), post a message into CHQ saying: "at least one domain is now 1/0/0 in MS; consider running `!!/watch spam\.example\.com`"
+
+Complications:
+* when is it TP? 2 feedbacks?
+* do we bother checking to see if it's already been watched? 
+  * maybe it was a reason in the post; that might be easy
+  * either way, no harm in attempting a new watch
+* do we try to de-regex the domain? is there already a function for this? basically: escaping the periods.
+* do we assume there's just one new domain? more generally, should loop through any/all, but then the chat message might become too long (think of "gold mine" posts with 20 new domains)
