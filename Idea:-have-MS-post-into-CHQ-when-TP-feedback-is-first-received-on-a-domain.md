@@ -1,9 +1,10 @@
 1. new spam domain is seen in a post (`spam.example.com`)
 2. TP feedback is given, making `spam.example.com` be 1/0/0
-3. IIF (one of the domains) in the now-TP post is 1/0/0 (could consider 1+/0/0, but those have higher odds of being watched already), post a message into CHQ saying: "at least one domain in [MS link] is now 1/0/0 in MS; consider adding watches"
+3. IIF (one of the domains) in the now-TP post is 1/0/0 (could consider 1+/0/0, but those have higher odds of being watched already), post a message into CHQ saying: "at least one domain in [MS link] is now 1/0/0 in MS; consider adding watches". Or append a string to the existing message: 
+... `tpu- feedback received on [[MS](https://metasmoke.erwaysoftware.com/post/####)] [title](on-site link)` + `new TP domain`
 
 Complications:
-* when is it TP? 2 feedbacks?
+* when is it officially TP? 2 feedbacks? Are we OK with 1 "TP" feedback triggering this?
 * do we bother checking to see if it's already been watched? 
   * maybe it was a reason in the post; that might be easy
   * either way, no harm in attempting a new watch
