@@ -14,3 +14,17 @@ Complications:
 Info:
 * ms chat user: https://chat.stackexchange.com/users/478536/metasmoke
 * file is likely https://github.com/Charcoal-SE/metasmoke/blob/master/app/models/feedback.rb
+
+Subroutine:
+```
+  def send_to_chat
+    return if chat_user_id.present?
+    return if Feedback.where(post: post).where('feedback_type LIKE ?', "#{feedback_type[0]}%").where.not(id: id).exists?
+
+    message = "#{feedback_type} feedback received"
+    host = 'metasmoke.erwaysoftware.com'
+    link = url_helpers.url_for controller: :posts, action: :show, id: post.id, host: host, protocol: 'https'
+    message += " on \\[[MS](#{link})] [#{SmokeDetectorsHelper.escape_markdown post.title}‭](#{post.link})"
+    ActionCable.server.broadcast 'smokedetector_messages', message: message
+  end
+```
