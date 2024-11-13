@@ -28,3 +28,5 @@ Subroutine:
     ActionCable.server.broadcast 'smokedetector_messages', message: message
   end
 ```
+
+Also: report a 5+/0/0 domain that isn't blacklisted. 
